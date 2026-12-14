@@ -2,6 +2,7 @@
 # A fill-in template with every photographic decision locked as a bracketed
 # slot with a concrete default, plus one filled example (sage ceramic mug).
 # 92 words, 655 characters: under the 120-word brief and 780-char gate.
+# Every slot carries a shootable default, so a seller swaps only brackets.
 # Writes the entry to entry.txt in MAKEFUN_OUTPUT_DIR (default /output).
 import os
 
@@ -30,7 +31,7 @@ def main():
     path = os.path.join(OUT_DIR, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write(ENTRY)
-    print(f"wrote {words} words, {chars} chars to {path}")
+    print(f"wrote entry ({words} words, {chars} chars) to {path}")
 
 
 if __name__ == "__main__":
